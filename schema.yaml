@@ -1,0 +1,33 @@
+name: UserInfo
+contract: MyContract
+
+versions:
+  1:
+    fields:
+      name: String
+      age: UInt64
+  2:
+    fields:
+      name: String
+      age: UInt64
+      email: String
+    defaults:
+      email: '""'
+  3:
+    fields:
+      name: String
+      age: UInt64
+      email: String
+      verified: Bool
+    defaults:
+      verified: "false"
+  4:
+    fields:
+      name: String
+      age: UInt64
+      email: String
+      verified: Bool
+      vault: "@FlowToken.Vault"
+    defaults:
+      verified: "false"
+      vault: "FlowToken.createEmptyVault(vaultType: Type<@FlowToken.Vault>())"
